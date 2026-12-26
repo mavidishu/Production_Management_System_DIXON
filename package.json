@@ -23,7 +23,7 @@
     "express-session": "^1.18.0",
     "faker": "^5.5.3",
     "firebase": "^13.5.1",
-    "firebase-admin": "^12.2.0",
+    "firebase-admin": "^12.7.0",
     "method-override": "^3.0.0",
     "mongoose": "^8.24.10",
     "multer": "^2.5.0",
